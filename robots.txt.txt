@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hiveqash50-maker.github.io/studio-web/sitemap.xml
